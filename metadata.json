@@ -1,0 +1,9 @@
+{
+  "name": "Terrassa Digital Fàcil",
+  "description": "Una guía sencilla e intuitiva diseñada para que las personas mayores naveguen por la tecnología con confianza. Incluye gestión de medicamentos, citas médicas, transporte y contacto familiar.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation",
+    "microphone"
+  ]
+}
